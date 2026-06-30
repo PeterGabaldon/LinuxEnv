@@ -661,6 +661,7 @@ $python\
 $docker_context\
 $conda\
 $pixi\
+${custom.venv}\
 [](fg:color_bg3 bg:color_bg1)\
 $time\
 [ ](fg:color_bg1)\
@@ -811,6 +812,16 @@ format = '[[ $symbol( $environment) ](fg:#83a598 bg:color_bg3)]($style)'
 [pixi]
 style = "bg:color_bg3"
 format = '[[ $symbol( $version)( $environment) ](fg:color_fg0 bg:color_bg3)]($style)'
+
+# Python virtualenv — shown whenever $VIRTUAL_ENV is set, regardless of the
+# current directory (the built-in $python module is gated to Python projects),
+# so an active venv is always marked like bash's "(.venv)" prefix.
+[custom.venv]
+when = 'test -n "$VIRTUAL_ENV"'
+command = 'basename "$VIRTUAL_ENV"'
+symbol = ""
+style = "bg:color_bg3"
+format = '[[ $symbol $output ](fg:#83a598 bg:color_bg3)]($style)'
 
 [time]
 disabled = false

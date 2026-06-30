@@ -30,7 +30,8 @@ That's it. When it finishes, run `exec zsh` (or open a new terminal) and you're 
   language/runtime versions and time as coloured powerline
   segments) wrapped in a two-line, Kali-style frame (`┌── … ` / `└─$`, with `$`
   instead of the usual arrow). Inside a repo it shows branch plus ahead/behind and
-  dirty/staged status.
+  dirty/staged status. An active Python virtualenv is always marked (like bash's
+  `(.venv)`), regardless of the current directory.
 - **zsh plugins:** `zsh-autosuggestions`, `fast-syntax-highlighting`, `fzf-tab`,
   and the oh-my-zsh `sudo` plugin.
 - **CLI tools:** `fzf` (fuzzy finder), `zoxide` (smart `cd`), `atuin` (shell
@@ -86,9 +87,11 @@ one thing you need to know to start using it.
   terminals open in it — run `exec zsh` to switch immediately after installing.
 - **Starship prompt** — the Gruvbox Rainbow preset (the OS icon, `user@host`, directory, git, and
   language/runtime versions as coloured powerline segments, plus the time) wrapped
-  in a two-line, Kali-style frame ending in `└─$`. *Why:* your git state and
-  toolchain versions are visible at a glance in a consistent gruvbox palette.
-  *Usage:* it just appears; tweak it in `~/.config/starship.toml`.
+  in a two-line, Kali-style frame ending in `└─$`. An active Python virtualenv is
+  shown in its own segment (like bash's `(.venv)`) whenever `$VIRTUAL_ENV` is set,
+  in any directory. *Why:* your git state, toolchain versions, and active venv are
+  visible at a glance in a consistent gruvbox palette. *Usage:* it just appears;
+  tweak it in `~/.config/starship.toml`.
 
 ### Interactive zsh plugins
 
