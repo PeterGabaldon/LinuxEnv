@@ -24,7 +24,9 @@ Want only some of the tools? Use, e.g., `curl -fsSL https://sh.pgj11.com | bash 
 
 ## Demo
 
-[![asciicast](https://asciinema.org/a/1215756.svg?v=2)](https://asciinema.org/a/1215756)
+[![LinuxEnv demo](docs/demo.svg)](https://asciinema.org/a/1215756)
+
+Click the image to play the full recording on asciinema.org.
 
 ## What gets installed
 

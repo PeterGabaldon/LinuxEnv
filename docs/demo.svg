@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1650.97333268" height="895.9997760000001" font-family="'Cascadia Code','Source Code Pro',Menlo,Consolas,'DejaVu Sans Mono',monospace,'Symbols Nerd Font'" font-size="14px" style="">
+  <style>
+    .br { font-weight: bold }
+    .fa { fill-opacity: 0.5 }
+    .it { font-style: italic }
+    .un { text-decoration: underline }
+    .term-text tspan tspan { white-space: pre }
+
+    @font-face {
+      font-family: "Symbols Nerd Font";
+      src: url("https://asciinema.org/fonts/SymbolsNerdFont-Regular-337b40fc23735cb78fbe3379fae18138.woff2?vsn=d") format("woff2");
+    }
+
+  </style>
+
+  <defs>
+    <clipPath id="terminal-background-194-47-4-4">
+      <rect width="1650.97333268" height="895.9997760000001" rx="4" ry="4"/>
+    </clipPath>
+  </defs>
+  <image x="0" y="0" width="1650.97333268" height="895.9997760000001" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABiAAAASACAIAAAD5/hIdAAAhaElEQVR4XuzYsa0WNhiGURgDJUIibSaJdKdhhOyQiiJL3BmoqJMmNIiCIkNQuP3jIo+ti+xzyrewPrfP6zc///IKAAAAAP6v1wITAAAAAIXABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQvFhg+um339Ph/Nj+fP/rj33gYn98/PDwxc/f3j7c3/396eH+1z9fHu6n+vz131O/BgAAcBWBiS0EpkFgmhOYAAAAziAwsYXANAhMcwITAADAGQQmthCYBoFpTmACAAA4g8DEFgLTIDDNCUwAAABnEJjYQmAaBKY5gQkAAOAMAhNbCEyDwDQnMAEAAJxBYGILgWkQmOYEJgAAgDMITGwhMA0C05zABAAAcAaBiS0EpkFgmhOYAAAAziAwsYXANAhMcwITAADAGQQmthCYBoFpTmACAAA4g8DEFgLTIDDNCUwAAABnEJjYQmAaBKY5gQkAAOAMAhNbCEyDwDQnMAEAAJxBYGILgWkQmOYEJgAAgDMITGwhMA0C05zABAAAcAaBiS0EpkFgmhOYAAAAziAwsYXANAhMcwITAADAGQQmthCYBoFpTmACAAA4g8DEFgLTIDDNCUwAAABnEJjYQmAaBKY5gQkAAOAMAhNbCEyDwDQnMAEAAJxBYGILgWkQmOYEJgAAgDO8WGDiZT0/Pz884Onp6eEOAAAA8F8EpksJTAAAAMAqAtOlBCYAAABgFYHpUgITAAAAsIrAdCmBCQAAAFhFYLqUwAQAAACsIjBdSmACAAAAVhGYLiUwAQAAAKsITJcSmAAAAIBVBKZLCUwAAADAKgLTpQQmAAAAYBWB6VICEwAAALCKwHQpgQkAAABYRWC6lMAEAAAArCIwXUpgAgAAAFYRmC4lMAEAAACrCEyXEpgAAACAVQSmSwlMAAAAwCoC06UEJgAAAGAVgelSAhMAAACwisB0KYEJAAAAWEVgupTABAAAAKwiMF1KYAIAAABWEZguJTABAAAAqwhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAAAACJwAQAAABAIjABAAAAkAhMAAAAACQCEwAA8L0dO0T9cgnDMIzJKAcsgsmlnAWYjFZtZwVmt+UyTCazIEabYeqPOeEeXuE/1xWHj4F52ncDQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkAhMAAAAAicAEAAAAQCIwAQAAAJAITAAAAAAkzz6+f5cu+D9fv31/+MmXz78fnj9V/356/vBpL/958fD8qfrx89fDp9kBAAD4W277H2H578NbUxwkMA0RmBaBab8DAAAwT2C6k8B0lsA0RGBaBKb9DgAAwDyB6U4C01kC0xCBaRGY9jsAAADzBKY7CUxnCUxDBKZFYNrvAAAAzBOY7iQwnSUwDRGYFoFpvwMAADBPYLqTwHSWwDREYFoEpv0OAADAPIHpTgLTWQLTEIFpEZj2OwAAAPMEpjsJTGcJTEMEpkVg2u8AAADME5juJDCdJTANEZgWgWm/AwAAME9gupPAdJbANERgWgSm/Q4AAMA8gelOAtNZAtMQgWkRmPY7AAAA8wSmOwlMZwlMQwSmRWDa7wAAAMwTmO4kMJ0lMA0RmBaBab8DAAAwT2C6k8B0lsA0RGBaBKb9DgAAwDyB6U4C01kC0xCBaRGY9jsAAADzBKY7CUxnCUxDBKZFYNrvAAAAzBOY7iQwnSUwDRGYFoFpvwMAADBPYLqTwHSWwDREYFoEpv0OAADAPIHpTgLTWQLTEIFpEZj2OwAAAPMEpjsJTGcJTEMEpkVg2u8AAADME5juJDCdJTANEZgWgWm/AwAAME9gupPAdJbANERgWgSm/Q4AAMA8gelOAtNZAtMQgWkRmPY7AAAA8wSmOwlMZz179frN2RsBAAAAuIrABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJAITAAAAAInABAAAAEAiMAEAAACQCEwAAAAAJH8Asa1T5RZusUIAAAAASUVORK5CYII=" preserveAspectRatio="none" clip-path="url(#terminal-background-194-47-4-4)" style="image-rendering: pixelated; image-rendering: crisp-edges;"/>
+
+  <g style="">
+
+    
+    <svg x="8.42333333" y="9.333331000000001" class="default-text-fill">
+
+
+          <svg x="25.1015333234" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M1,0 A1,0.5 0 0 0 1,1 Z" fill="#3465a4"/>
+</svg>
+
+          <svg x="201.9915332534" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#3465a4"/>
+</svg>
+
+          <svg x="286.2248665534" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#d3d7cf"/>
+</svg>
+
+          <svg x="294.64819988339997" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#689d6a"/>
+</svg>
+
+          <svg x="303.07153321339996" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#458588"/>
+</svg>
+
+          <svg x="311.4948665434" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#665c54"/>
+</svg>
+
+          <svg x="395.7281998434" y="18.666662000000002" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 A1,0.5 0 0 1 0,1 Z" fill="#3c3836"/>
+</svg>
+
+
+
+          <svg x="25.1015333234" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#665c54"/>
+</svg>
+
+          <svg x="33.524866653400004" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#3c3836"/>
+</svg>
+
+          <svg x="67.2181999734" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1" fill="none" stroke="#504945" stroke-width="0.07" stroke-linejoin="miter"/>
+</svg>
+
+          <svg x="117.75819995340001" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#fabd2f"/>
+</svg>
+
+          <svg x="126.1815332834" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#3c3836"/>
+</svg>
+
+          <svg x="159.8748666034" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1" fill="none" stroke="#ebdbb2" stroke-width="0.07" stroke-linejoin="miter"/>
+</svg>
+
+          <svg x="210.4148665834" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#504945"/>
+</svg>
+
+          <svg x="218.83819991340002" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#3c3836"/>
+</svg>
+
+          <svg x="252.5315332334" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1" fill="none" stroke="#ebdbb2" stroke-width="0.07" stroke-linejoin="miter"/>
+</svg>
+
+          <svg x="303.07153321339996" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M0,0 L1,0.5 L0,1 Z" fill="#504945"/>
+</svg>
+
+          <svg x="1339.1415328034" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M1,0 L0,0.5 L1,1 Z" fill="#504945"/>
+</svg>
+
+          <svg x="1448.6448660934" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M1,0 L0,0.5 L1,1" fill="none" stroke="#a89984" stroke-width="0.07" stroke-linejoin="miter"/>
+</svg>
+
+          <svg x="1516.0315327334" y="858.666452" width="8.760266663200001" height="18.666662000000002" viewBox="0 0 1 1" preserveAspectRatio="none" overflow="visible">
+  <path d="M1,0 L0,0.5 L1,1 Z" fill="#bdae93"/>
+</svg>
+
+
+      <text xml:space="preserve" class="term-text" style="fill: #cdd0d6">
+        <tspan y="0.0">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="18.666662000000002">
+          <tspan dy="1em" x="0.0" class="br" style="fill: #d3d7cf">┌</tspan><tspan x="8.42333333" class="br" style="fill: #d3d7cf">─</tspan><tspan x="16.84666666" class="br" style="fill: #d3d7cf">─</tspan><tspan x="33.69333332" class="br" style="fill: #ffffff">󰕈 root@8ec858550c5c </tspan><tspan x="210.58333325" style="fill: #3c3836"> ~/test2 </tspan><tspan x="320.08666654" style="fill: #fbf1c7">  19:09 </tspan><tspan x="404.31999984000004" style="fill: #3c3836"> </tspan><tspan x="412.74333317">                                                                                                                                                 </tspan>
+        </tspan><tspan y="37.333324000000005">
+          <tspan dy="1em" x="0.0" class="br" style="fill: #d3d7cf">└</tspan><tspan x="8.42333333" class="br" style="fill: #d3d7cf">─</tspan><tspan x="16.84666666" class="br" style="fill: #3465a4">$</tspan><tspan x="25.269999990000002"> </tspan><tspan x="33.69333332" style="fill: #64bc69">echo</tspan><tspan x="67.38666664"> test &gt; test</tspan><tspan x="168.4666666" style="fill: #191c22"> </tspan><tspan x="176.88999993000002">                                                                                                                                                                             </tspan>
+        </tspan><tspan y="55.99998600000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="74.66664800000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="93.33331000000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="111.99997200000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="130.66663400000002">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="149.33329600000002">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="167.99995800000002">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="186.66662000000002">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="205.33328200000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="223.99994400000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="242.66660600000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="261.33326800000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="279.99993">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="298.66659200000004">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="317.333254">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="335.99991600000004">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="354.666578">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="373.33324000000005">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="391.999902">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="410.66656400000005">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="429.333226">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="447.99988800000006">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="466.66655000000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="485.33321200000006">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="503.99987400000003">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="522.6665360000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="541.333198">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="559.99986">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="578.6665220000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="597.3331840000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="615.999846">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="634.666508">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="653.33317">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="671.9998320000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="690.6664940000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="709.333156">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="727.999818">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="746.6664800000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="765.3331420000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="783.999804">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="802.666466">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="821.3331280000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="839.9997900000001">
+          <tspan dy="1em" x="0.0">                                                                                                                                                                                                  </tspan>
+        </tspan><tspan y="858.666452">
+          <tspan dy="1em" x="0.0" style="fill: #bdae93"> 0 </tspan><tspan x="42.11666665" style="fill: #504945"> 0 </tspan><tspan x="75.80999997" class="br" style="fill: #504945"> zsh </tspan><tspan x="134.77333328" style="fill: #ebdbb2"> 1 </tspan><tspan x="168.4666666" style="fill: #ebdbb2"> zsh </tspan><tspan x="227.42999991" style="fill: #ebdbb2"> 2 </tspan><tspan x="261.12333323" style="fill: #ebdbb2"> zsh </tspan><tspan x="311.66333321" style="fill: #ebdbb2">                                                                                                                          </tspan><tspan x="1347.7333328" style="fill: #a89984"> 2026-06-09 </tspan><tspan x="1457.23666609" style="fill: #a89984"> 19:09 </tspan><tspan x="1524.6233327300001" style="fill: #3c3836"> 8ec858550c5c</tspan>
+        </tspan>
+      </text>
+    </svg>
+  </g>
+
+  
+    <svg x="735.887" y="358.4" width="179.2" height="179.2">
+  <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000.0 1000.0" style="filter: drop-shadow(0px 0px 5px rgba(0, 0, 0, 0.4))">
+  <defs>
+    <mask id="small-triangle-mask">
+      <rect width="100%" height="100%" fill="white"/>
+      <polygon points="700.0 500.0, 400.00000000000006 326.7949192431122, 399.9999999999999 673.2050807568877" fill="black">
+      </polygon>
+    </mask>
+  </defs>
+  <polygon points="1000.0 500.0, 250.0000000000001 66.98729810778059, 249.99999999999977 933.0127018922192" mask="url(#small-triangle-mask)" fill="white">
+  </polygon>
+  <polyline points="673.2050807568878 400.0, 326.7949192431123 600.0" stroke="white" stroke-width="90">
+  </polyline>
+</svg>
+</svg>
+  
+</svg>
