@@ -2,7 +2,11 @@
 #
 # shell-env — one-command zsh environment setup.
 #
-#     curl sh.pgj11.com | bash
+#     curl -fsSL https://sh.pgj11.com | bash
+#     curl -fsSL https://sh.pgj11.com | bash -s -- --only zsh,starship,fzf
+#     curl -fsSL https://sh.pgj11.com | bash -s -- --skip font,atuin
+#
+#   Run with --list to see the components, --help for all options.
 #
 # Turns a fresh Linux box into a modern, git-aware zsh CLI environment:
 # zsh + Starship prompt + interactive plugins + a set of modern CLI tools,
@@ -18,6 +22,8 @@
 #     standard user, offer once to use sudo for the full system-package install.
 #   - Cross-distro (apt/dnf/pacman/zypper/apk) and cross-arch (x86_64/aarch64/
 #     armv7). Falls back to user-local installs in ~/.local/bin without root.
+#   - Modular: every tool is a named component; --only/--skip (or the
+#     LINUXENV_ONLY/LINUXENV_SKIP env vars) install just a subset.
 #   - CLI-only: never touches GUI/desktop settings.
 #
 set -euo pipefail
@@ -150,6 +156,8 @@ maybe_request_sudo() {
   [ "$PRIV" = none ] || return 0          # already root or passwordless sudo
   [ "$SUDO_AVAILABLE" -eq 1 ] || return 0 # no sudo to escalate with
   [ -n "$PKG" ] || return 0               # root buys nothing without a pkg mgr
+  # Only plugins/font selected? Neither uses the package manager.
+  want_any zsh git curl tmux vim fzf zoxide atuin ripgrep eza delta starship bat fd bat-extras || return 0
   can_prompt || return 0                  # piped with no terminal — stay local
 
   step "Standard user detected"
@@ -169,6 +177,170 @@ maybe_request_sudo() {
 
 # True when we have both a privilege path and a known package manager.
 can_sys_install() { [ "$PRIV" != none ] && [ -n "$PKG" ]; }
+
+# ---------------------------------------------------------------------------
+# Component selection (modular install)
+# ---------------------------------------------------------------------------
+# Every installable piece is a named component. By default all of them are
+# installed; --only/--skip (or LINUXENV_ONLY/LINUXENV_SKIP when piped) narrow
+# the set. A component brings its own dotfile with it (e.g. `tmux` also writes
+# ~/.tmux.conf, `zsh` also writes ~/.zshrc and sets the default shell).
+ALL_COMPONENTS="zsh plugins starship font git curl tmux vim fzf zoxide atuin ripgrep eza delta bat bat-extras fd"
+GROUP_SHELL="zsh plugins starship font"
+GROUP_BASE="git curl tmux vim"
+GROUP_CLI="fzf zoxide atuin ripgrep eza delta bat bat-extras fd"
+
+ONLY="${LINUXENV_ONLY:-}"   # comma/space separated components or groups
+SKIP="${LINUXENV_SKIP:-}"
+SELECTED=""                 # resolved, space separated, in canonical order
+
+usage() {
+  cat <<'USAGE'
+LinuxEnv installer — modern zsh CLI environment.
+
+Usage:
+  install.sh [--only LIST] [--skip LIST] [--list] [--help]
+
+  curl -fsSL https://sh.pgj11.com | bash                         # everything
+  curl -fsSL https://sh.pgj11.com | bash -s -- --only zsh,starship,fzf
+  curl -fsSL https://sh.pgj11.com | bash -s -- --skip font,atuin
+  curl -fsSL https://sh.pgj11.com | LINUXENV_ONLY=cli bash
+
+Options:
+  --only LIST   Install only these components/groups (comma separated).
+  --skip LIST   Install everything (or the --only set) except these.
+  --list        Show the available components and groups, then exit.
+  -h, --help    Show this help, then exit.
+
+Environment (used when no matching option is given):
+  LINUXENV_ONLY, LINUXENV_SKIP   Same as --only / --skip.
+USAGE
+}
+
+list_components() {
+  cat <<'LIST'
+Components:
+  zsh          zsh + ~/.zshrc, set as the default shell
+  plugins      zsh-autosuggestions, fast-syntax-highlighting, fzf-tab, sudo
+  starship     Starship prompt + ~/.config/starship.toml
+  font         UbuntuMono Nerd Font
+  git          git
+  curl         curl
+  tmux         tmux + ~/.tmux.conf (tpm + gruvbox)
+  vim          vim + ~/.vimrc (afterglow colorscheme)
+  fzf          fuzzy finder
+  zoxide       smarter cd
+  atuin        shell history database
+  ripgrep      rg, fast recursive grep (alias: rg)
+  eza          modern ls
+  delta        git diff pager
+  bat          cat with highlighting + Afterglow theme
+  bat-extras   batman / batdiff / prettybat
+  fd           modern find
+
+Groups:
+  all          every component (the default)
+  shell        zsh plugins starship font
+  base         git curl tmux vim
+  cli          fzf zoxide atuin ripgrep eza delta bat bat-extras fd
+LIST
+}
+
+# True when <name> is in the space separated <list>.
+in_list() { case " $2 " in *" $1 "*) return 0 ;; esac; return 1; }
+
+# True when component <name> was selected for this run.
+want() { in_list "$1" "$SELECTED"; }
+
+# True when at least one of the given components was selected.
+want_any() {
+  local c
+  for c in "$@"; do want "$c" && return 0; done
+  return 1
+}
+
+# Expand a comma/space separated list of components and groups into component
+# names. Fails (with an error) on any unknown name.
+expand_components() {
+  local item out="" items=()
+  IFS=', ' read -r -a items <<< "$1"
+  for item in "${items[@]}"; do
+    item="${item,,}"
+    case "$item" in
+      "")        ;;
+      all)       out="$out $ALL_COMPONENTS" ;;
+      shell)     out="$out $GROUP_SHELL" ;;
+      base)      out="$out $GROUP_BASE" ;;
+      cli)       out="$out $GROUP_CLI" ;;
+      rg)        out="$out ripgrep" ;;
+      bat_extras|batextras) out="$out bat-extras" ;;
+      *)
+        if in_list "$item" "$ALL_COMPONENTS"; then
+          out="$out $item"
+        else
+          err "unknown component: '$item' (run with --list to see them)"
+          return 1
+        fi
+        ;;
+    esac
+  done
+  printf '%s\n' "$out"
+}
+
+# Add <dep> to the selection when <comp> needs it and it isn't installed yet.
+add_dependency() {
+  local comp="$1" dep="$2" cmd="$3"
+  want "$comp" || return 0
+  want "$dep" && return 0
+  have "$cmd" && return 0
+  SELECTED="$SELECTED $dep"
+  info "Adding '$dep' (required by '$comp')"
+}
+
+parse_args() {
+  while [ $# -gt 0 ]; do
+    case "$1" in
+      --only)   [ $# -ge 2 ] || { err "--only needs a value"; exit 2; }; ONLY="$2"; shift 2 ;;
+      --only=*) ONLY="${1#*=}"; shift ;;
+      --skip)   [ $# -ge 2 ] || { err "--skip needs a value"; exit 2; }; SKIP="$2"; shift 2 ;;
+      --skip=*) SKIP="${1#*=}"; shift ;;
+      --list)   list_components; exit 0 ;;
+      -h|--help) usage; exit 0 ;;
+      *) err "unknown option: $1"; usage >&2; exit 2 ;;
+    esac
+  done
+}
+
+resolve_components() {
+  local base skipped c
+  if [ -n "$ONLY" ]; then
+    base="$(expand_components "$ONLY")" || exit 2
+  else
+    base="$ALL_COMPONENTS"
+  fi
+  skipped=""
+  if [ -n "$SKIP" ]; then
+    skipped="$(expand_components "$SKIP")" || exit 2
+  fi
+  SELECTED=""
+  for c in $ALL_COMPONENTS; do
+    if in_list "$c" "$base" && ! in_list "$c" "$skipped"; then
+      SELECTED="$SELECTED $c"
+    fi
+  done
+  SELECTED="${SELECTED# }"
+  if [ -z "$SELECTED" ]; then
+    err "no components selected — nothing to install (see --list)"
+    exit 2
+  fi
+}
+
+# Pull in what selected components can't work without (only if missing).
+resolve_dependencies() {
+  add_dependency plugins    git git
+  add_dependency tmux       git git
+  add_dependency bat-extras bat bat
+}
 
 # ---------------------------------------------------------------------------
 # Paths
@@ -417,24 +589,25 @@ ensure_bat_extras() {
 }
 
 install_tools() {
+  want_any zsh git curl tmux vim fzf zoxide atuin ripgrep eza delta starship bat fd bat-extras || return 0
   step "Installing CLI tools"
   # Baseline (package manager only).
-  ensure_pkg_only zsh  zsh  || true
-  ensure_pkg_only git  git  || true
-  ensure_pkg_only curl curl || true
-  ensure_pkg_only tmux tmux || true
-  ensure_pkg_only vim  vim  || true
+  if want zsh;  then ensure_pkg_only zsh  zsh  || true; fi
+  if want git;  then ensure_pkg_only git  git  || true; fi
+  if want curl; then ensure_pkg_only curl curl || true; fi
+  if want tmux; then ensure_pkg_only tmux tmux || true; fi
+  if want vim;  then ensure_pkg_only vim  vim  || true; fi
   # Modern tools (package, else GitHub release binary).
-  ensure_tool fzf      fzf      junegunn/fzf       fzf      || true
-  ensure_tool zoxide   zoxide   ajeetdsouza/zoxide zoxide   || true
-  ensure_tool atuin    atuin    atuinsh/atuin      atuin    || true
-  ensure_tool rg       rg       BurntSushi/ripgrep rg       || true
-  ensure_tool eza      eza      eza-community/eza  eza      || true
-  ensure_tool delta    delta    dandavison/delta   delta    || true
-  ensure_tool starship starship starship/starship  starship || true
-  ensure_bat        || true
-  ensure_fd         || true
-  ensure_bat_extras || true
+  if want fzf;      then ensure_tool fzf      fzf      junegunn/fzf       fzf      || true; fi
+  if want zoxide;   then ensure_tool zoxide   zoxide   ajeetdsouza/zoxide zoxide   || true; fi
+  if want atuin;    then ensure_tool atuin    atuin    atuinsh/atuin      atuin    || true; fi
+  if want ripgrep;  then ensure_tool rg       rg       BurntSushi/ripgrep rg       || true; fi
+  if want eza;      then ensure_tool eza      eza      eza-community/eza  eza      || true; fi
+  if want delta;    then ensure_tool delta    delta    dandavison/delta   delta    || true; fi
+  if want starship; then ensure_tool starship starship starship/starship  starship || true; fi
+  if want bat;        then ensure_bat        || true; fi
+  if want fd;         then ensure_fd         || true; fi
+  if want bat-extras; then ensure_bat_extras || true; fi
 }
 
 # ---------------------------------------------------------------------------
@@ -468,6 +641,7 @@ ensure_sudo_plugin() {
 }
 
 install_plugins() {
+  want plugins || return 0
   step "Installing zsh plugins"
   if ! have git; then
     warn "git is unavailable; skipping zsh plugins"
@@ -967,13 +1141,14 @@ install_font() {
 }
 
 install_dotfiles() {
+  want_any zsh starship tmux vim bat font || return 0
   step "Writing dotfiles"
-  write_zshrc
-  write_starship
-  write_tmux
-  write_vim
-  install_bat_theme
-  install_font
+  if want zsh;      then write_zshrc; fi
+  if want starship; then write_starship; fi
+  if want tmux;     then write_tmux; fi
+  if want vim;      then write_vim; fi
+  if want bat;      then install_bat_theme || true; fi
+  if want font;     then install_font || true; fi
 }
 
 # ---------------------------------------------------------------------------
@@ -1039,6 +1214,7 @@ add_exec_zsh_guard() {
 
 DEFAULT_SHELL_NOTE=""   # message appended to the final summary
 set_default_shell() {
+  want zsh || return 0
   step "Setting zsh as the default shell"
   local zsh_path; zsh_path="$(command -v zsh 2>/dev/null || true)"
   if [ -z "$zsh_path" ]; then
@@ -1065,16 +1241,23 @@ set_default_shell() {
 # ---------------------------------------------------------------------------
 print_summary() {
   step "All done — no reboot needed"
-  info "Start your new shell now with:  ${C_BOLD}exec zsh${C_RESET}"
-  info "…or simply open a new terminal."
-  [ -n "$DEFAULT_SHELL_NOTE" ] && info "$DEFAULT_SHELL_NOTE"
-  info "Tip: terminal glyphs need a Nerd Font — set your terminal to \"UbuntuMono Nerd Font Mono\"."
+  info "Selected components: $SELECTED"
+  if want zsh; then
+    info "Start your new shell now with:  ${C_BOLD}exec zsh${C_RESET}"
+    info "…or simply open a new terminal."
+  fi
+  if [ -n "$DEFAULT_SHELL_NOTE" ]; then info "$DEFAULT_SHELL_NOTE"; fi
+  if want_any starship font eza; then
+    info "Tip: terminal glyphs need a Nerd Font — set your terminal to \"UbuntuMono Nerd Font Mono\"."
+  fi
 }
 
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 main() {
+  parse_args "$@"
+  resolve_components
   detect_interactive
   detect_os
   detect_pkg
@@ -1090,6 +1273,8 @@ main() {
   info "Package mgr:  ${PKG:-none detected}"
   info "Architecture: $ARCH (uname -m: $(uname -m))"
   info "Mode:         $mode"
+  info "Components:   $SELECTED"
+  resolve_dependencies
 
   # Offer to escalate before reporting the final privilege/install path, so a
   # standard user can opt into the full, system-package install.

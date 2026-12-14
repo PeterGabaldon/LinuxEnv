@@ -19,6 +19,9 @@ curl -fsSL https://sh.pgj11.com | bash
 
 That's it. When it finishes, run `exec zsh` (or open a new terminal) and you're done.
 
+Want only some of the tools? Use, e.g., `curl -fsSL https://sh.pgj11.com | bash -s -- --only zsh,starship,fzf`
+(see [Modular install](#modular-install-pick-only-the-tools-you-want)).
+
 ## Demo
 
 [![asciicast](https://asciinema.org/a/1215756.svg)](https://asciinema.org/a/1215756)
@@ -49,6 +52,74 @@ That's it. When it finishes, run `exec zsh` (or open a new terminal) and you're 
 
 It is a **CLI-only** setup — it never touches GUI/desktop settings. Dark theme
 throughout.
+
+## Modular install: pick only the tools you want
+
+By default everything listed above is installed. The installer is **modular**, though:
+every tool is a named *component*, and you can install just a subset, even
+through the one-liner. Pass options to the piped script with `bash -s --`:
+
+```sh
+# Only zsh, the Starship prompt and fzf
+curl -fsSL https://sh.pgj11.com | bash -s -- --only zsh,starship,fzf
+
+# Everything except the Nerd Font and atuin
+curl -fsSL https://sh.pgj11.com | bash -s -- --skip font,atuin
+
+# Just the modern CLI tools, without atuin
+curl -fsSL https://sh.pgj11.com | bash -s -- --only cli --skip atuin
+
+# See every component and group
+curl -fsSL https://sh.pgj11.com | bash -s -- --list
+```
+
+Or use environment variables instead of options (note that the variable goes
+before `bash`, not before `curl`):
+
+```sh
+curl -fsSL https://sh.pgj11.com | LINUXENV_ONLY=zsh,plugins,starship bash
+curl -fsSL https://sh.pgj11.com | LINUXENV_SKIP=font bash
+```
+
+| Option | Env variable | Effect |
+| --- | --- | --- |
+| `--only LIST` | `LINUXENV_ONLY` | Install only these components/groups |
+| `--skip LIST` | `LINUXENV_SKIP` | Leave these out (of everything, or of the `--only` set) |
+| `--list` | | Print the components and groups, then exit |
+| `-h`, `--help` | | Print usage, then exit |
+
+`LIST` is comma-separated. Options override the matching environment variable.
+
+**Components:** `zsh`, `plugins`, `starship`, `font`, `git`, `curl`, `tmux`,
+`vim`, `fzf`, `zoxide`, `atuin`, `ripgrep` (or `rg`), `eza`, `delta`, `bat`,
+`bat-extras`, `fd`.
+
+**Groups:**
+
+| Group | Components |
+| --- | --- |
+| `all` | everything (the default) |
+| `shell` | `zsh plugins starship font` |
+| `base` | `git curl tmux vim` |
+| `cli` | `fzf zoxide atuin ripgrep eza delta bat bat-extras fd` |
+
+How it behaves:
+
+- **Each component brings its own config.** `zsh` also writes `~/.zshrc` and sets
+  zsh as the default shell; `starship` writes `~/.config/starship.toml`; `tmux`
+  writes `~/.tmux.conf` with tpm + gruvbox; `vim` writes `~/.vimrc` with afterglow;
+  `bat` installs the Afterglow bat theme. Leave a component out and its dotfile
+  isn't touched.
+- **Dependencies are added for you.** If a selected component needs something
+  that is missing, it is pulled in and reported: `plugins` and `tmux` add `git`
+  (to clone plugins), `bat-extras` adds `bat`.
+- **Bad input stops early.** An unknown component name, or a selection that ends
+  up empty, aborts with an error before anything is installed.
+- **Safe to combine.** The generated `~/.zshrc` only enables tools that are
+  actually installed, so you can install `zsh` now and add, e.g., `--only cli`
+  later; re-running is idempotent.
+- The optional sudo prompt is skipped when you select only components that don't
+  need the package manager (`plugins`, `font`).
 
 ## Supported systems
 
@@ -177,6 +248,9 @@ Every push and pull request runs [`.github/workflows/ci.yml`](.github/workflows/
   Ubuntu, Debian, Fedora, Arch, and Alpine containers, then the workflow asserts
   the dotfiles were written, the core tools are on `PATH`, and the generated
   `~/.zshrc` and `starship.toml` parse.
+- **Modular install:** partial installs piped like the one-liner (`--only`/`--skip`
+  and `LINUXENV_ONLY`) check that exactly the selected tools and dotfiles appear,
+  that dependencies are added, and that unknown component names are rejected.
 
 ## How deployment works
 
