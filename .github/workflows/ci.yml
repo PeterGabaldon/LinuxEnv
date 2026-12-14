@@ -79,3 +79,58 @@ jobs:
 
               echo "INTEGRATION OK: ${{ matrix.image }}"
             '
+
+  modular:
+    name: Modular install (${{ matrix.case }})
+    runs-on: ubuntu-latest
+    needs: lint
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Piped like the one-liner, with options after `bash -s --`.
+          - case: "--only cli --skip atuin"
+            run: "cat install.sh | bash -s -- --only cli --skip atuin"
+            present: "fzf zoxide rg eza delta bat fd"
+            absent: "atuin zsh starship tmux vim"
+            files_absent: ".zshrc .tmux.conf .vimrc .config/starship.toml"
+          # Piped with the environment-variable form; git is pulled in as a
+          # dependency of the plugins.
+          - case: "LINUXENV_ONLY=zsh,plugins"
+            run: "cat install.sh | LINUXENV_ONLY=zsh,plugins bash"
+            present: "zsh git"
+            absent: "fzf starship tmux vim eza"
+            files_absent: ".tmux.conf .vimrc .config/starship.toml"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run a partial install and verify the selection
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          RUN: ${{ matrix.run }}
+          PRESENT: ${{ matrix.present }}
+          ABSENT: ${{ matrix.absent }}
+          FILES_ABSENT: ${{ matrix.files_absent }}
+        run: |
+          docker run --rm -v "$PWD":/src -w /src \
+            -e GITHUB_TOKEN -e RUN -e PRESENT -e ABSENT -e FILES_ABSENT \
+            ubuntu:latest sh -c '
+              set -eu
+              apt-get update -y && apt-get install -y --no-install-recommends bash curl ca-certificates
+
+              # Invalid input must be rejected before anything is installed.
+              if bash install.sh --only nope; then echo "unknown component accepted"; exit 1; fi
+
+              sh -c "$RUN"
+              export PATH="$HOME/.local/bin:$PATH"
+
+              for c in $PRESENT; do
+                command -v "$c" >/dev/null 2>&1 || { echo "MISSING COMMAND: $c"; exit 1; }
+              done
+              for c in $ABSENT; do
+                if command -v "$c" >/dev/null 2>&1; then echo "UNEXPECTED COMMAND: $c"; exit 1; fi
+              done
+              for f in $FILES_ABSENT; do
+                if [ -e "$HOME/$f" ]; then echo "UNEXPECTED FILE: $f"; exit 1; fi
+              done
+              echo "MODULAR OK: $RUN"
+            '
